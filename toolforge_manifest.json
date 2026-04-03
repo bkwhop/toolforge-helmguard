@@ -1,0 +1,8 @@
+{
+  "title": "HelmGuard CLI \u2014 Cost & Policy Preflight",
+  "slug": "helmguard-cli-cost-policy-preflight",
+  "tool_type": "cli_tool",
+  "version": "v1.0.0",
+  "projected_mrr": 19850.0,
+  "pricing_model": "Core (MIT): free. Pro CLI: $129/user/year (or $14/month/user billed monthly) includes local Pro features and priority email support. Team SaaS: $299/month includes 5 seats, 10 repos, and PR status checks; $29/month per additional seat; $49/month per additional 10 repos. Enterprise: $1,500/month (annual) includes self-hosted control plane, SSO/SAML, SCIM, private catalog mirrors, and premium support. Optional add-on: Curated policy pack bundle $49/month/org."
+}
