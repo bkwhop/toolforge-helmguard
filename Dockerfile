@@ -2,4 +2,4 @@ FROM python:3.12-slim
 WORKDIR /app
 COPY . .
 ENV PYTHONPATH=/app/src
-CMD ["python", "-m", "helmguard.cli", "template"]
+CMD ["python", "-m", "helmguardcli.cli", "template"]

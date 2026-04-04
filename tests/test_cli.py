@@ -5,7 +5,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
-from helmguard.analyzer import analyze_submission
+from helmguardcli.analyzer import analyze_submission
 
 
 def test_analyze_submission_returns_a_report() -> None:

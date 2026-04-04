@@ -20,8 +20,7 @@ def _score_text(text: str) -> int:
 
 def analyze_submission(payload: dict[str, str]) -> dict[str, Any]:
     normalized = {
-        field["name"]: str(payload.get(field["name"], "")).strip()
-        for field in INTAKE_FIELDS
+        field["name"]: str(payload.get(field["name"], "")).strip() for field in INTAKE_FIELDS
     }
     dimension_scores = {}
     for index, dimension in enumerate(ANALYSIS_DIMENSIONS):
@@ -31,11 +30,14 @@ def analyze_submission(payload: dict[str, str]) -> dict[str, Any]:
     recommendations = []
     for rule in RECOMMENDATION_RULES:
         lowered = rule.lower()
-        if "clarity" in lowered and dimension_scores.get("clarity", 100) < 60:
-            recommendations.append(rule)
-        elif "urgency" in lowered and dimension_scores.get("urgency", 100) < 60:
-            recommendations.append(rule)
-        elif "monetization" in lowered and dimension_scores.get("monetization", 100) < 60:
+        if (
+            "clarity" in lowered
+            and dimension_scores.get("clarity", 100) < 60
+            or "urgency" in lowered
+            and dimension_scores.get("urgency", 100) < 60
+            or "monetization" in lowered
+            and dimension_scores.get("monetization", 100) < 60
+        ):
             recommendations.append(rule)
 
     if not recommendations:

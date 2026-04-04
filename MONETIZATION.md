@@ -4,9 +4,17 @@
 
         - MIT core: keep the main workflow, basic recommendations, and local usage usable for everyone.
         - Paid path: Sell a Pro desktop or CLI license with automation, exports, and policy packs, plus an optional hosted dashboard.
-        - Primary model: Open-core MIT CLI for broad adoption + paid upgrades: (1) Pro CLI license key unlocks price-accurate simulation, curated policy packs, PR annotations, and baselines; (2) Hosted Team SaaS for org dashboards, SSO/SAML, policy/baseline management, and audit; (3) Enterprise self-hosted control plane with private catalog mirrors and offline licensing. Simple trial: 14-day Pro features with license key; frictionless checkout via Stripe with license auto-provisioning.
-        - Starter pricing: Core (MIT): free. Pro CLI: $129/user/year (or $14/month/user billed monthly) includes local Pro features and priority email support. Team SaaS: $299/month includes 5 seats, 10 repos, and PR status checks; $29/month per additional seat; $49/month per additional 10 repos. Enterprise: $1,500/month (annual) includes self-hosted control plane, SSO/SAML, SCIM, private catalog mirrors, and premium support. Optional add-on: Curated policy pack bundle $49/month/org.
-        - Projected MRR target: $19,850
+        - Primary model: Freemium with Pro Features
+        - Starter pricing: $129/month or $1,299/year, with enterprise and add-on options
+        - Projected MRR target: $15,480
+
+        ## Free Core vs Paid Pro
+
+        - The MIT license applies to the free core that ships in this repository.
+        - Pro features should be delivered through a license key, paid add-on package, hosted service, premium rules pack,
+          premium templates, or another commercial distribution path that you control.
+        - Commercial use of the Pro tier requires buying the paid version or receiving a valid license key from you.
+        - Keep the free core useful, but reserve the high-leverage automation, collaboration, and premium outputs for Pro.
 
         ## Suggested Gumroad Product Name
 
@@ -29,8 +37,15 @@ Positioning: Sell the Pro tier as the fastest way to automate repeat audits, exp
 
         - Gumroad / Lemon Squeezy listing: add your product link here
         - Stripe payment link: add your checkout link here
-        - Hosted deployment target: PyPI package (helmguard), GitHub Releases, and GHCR OCI image ghcr.io/<org>/helmguard
+        - Hosted deployment target: Platform engineers, DevOps teams, and FinOps leads managing Helm-based deployments
         - Team / enterprise upsell: offer onboarding, premium templates, analytics, and admin controls
+
+        ## Support The Project And Unlock Pro
+
+        - Publish the MIT core publicly so users can trust the workflow and try it quickly.
+        - Offer the Pro tier as the faster, more automated, more team-friendly version.
+        - When someone asks for exports, automation, collaboration, premium reports, or managed hosting, send them to your Gumroad or Stripe checkout.
+        - After purchase, give them a Pro license key or access to the separately distributed Pro package.
 
         ## Lightweight Feedback Loop
 
@@ -64,29 +79,50 @@ Positioning: Sell the Pro tier as the fastest way to automate repeat audits, exp
         ## Gumroad Setup Checklist
 
         - Create a Gumroad product draft named 'HelmGuard  — Cost & Policy Preflight - Operations Automation Toolkit Pro'.
-- Paste the suggested product description and shorten the first sentence into a strong hook.
-- Add the MIT core as the free version or lead magnet.
-- Create one Pro offer with the recommended pricing tiers.
+- Paste the ready-to-copy product description and keep the first sentence as your simple sales hook.
+- Upload the MIT version as the free lead magnet so people can try the core workflow before buying.
+- Create your Pro tier using the suggested pricing and Pro features below.
 - Upload a simple cover image using the suggested cover description.
-- Add 3-5 Pro features as outcome-focused bullets.
-- Paste your Gumroad link into MONETIZATION.md and README.md.
-- Mirror the offer in Stripe if you want a second checkout path.
+- Paste your real Gumroad and Stripe links back into README.md and MONETIZATION.md.
+- Mirror the same offer in Stripe if you want a second checkout path.
+
+        ## Next Steps To Monetize This Tool
+
+        1. Create a Gumroad product named 'HelmGuard  — Cost & Policy Preflight - Operations Automation Toolkit Pro'.
+2. Upload the free MIT version as the lead magnet so users can try the useful core before paying.
+3. Create the Pro offer using these starter tiers: Free MIT core | One-time Pro license: $49 | Optional maintenance or automation subscription: $12/month
+4. Copy the suggested Pro features into your Gumroad offer and rewrite them as outcome-focused bullets.
+5. Paste your real Gumroad link and Stripe link into README.md and MONETIZATION.md.
+6. Share the MIT repo publicly only after the monetization links are live.
+
+        ## Monetization Readiness Checklist
+
+        - [ ] Gumroad product created for 'HelmGuard  — Cost & Policy Preflight - Operations Automation Toolkit Pro'
+- [ ] MIT version uploaded as the free lead magnet
+- [ ] Pro tier created with clear pricing and value positioning
+- [ ] Real Gumroad link pasted into README.md
+- [ ] Real Gumroad and Stripe links pasted into MONETIZATION.md
+- [ ] PRO_FEATURES.md reviewed so the paid offer matches the real upgrade path
+
+        ## License Key Validation Example
+
+        Example license-key check:
+
+```python
+import os
+
+license_key = os.getenv("TOOLFORGE_PRO_LICENSE_KEY", "").strip()
+pro_enabled = license_key.startswith("tfpro-") and len(license_key) >= 16
+```
 
         ## Go-To-Market Notes
 
-        - GitHub Action for helmguard preflight with one-click setup and README badges
-- Homebrew/Scoop packages and an OCI image referenced in quickstart docs
-- Launch posts and guides on CNCF Slack, Kubernetes and FinOps channels
-- Blog series: Pre-deploy cost gates with Helm + OpenCost calibration (SEO)
-- Kyverno and OpenCost ecosystem cross-posts and example repos
-- Comparison pages vs kube-linter/kube-score (focus on cost delta + policy score)
-- GitHub Stars and template repos with sample .helmguard.yml and CI workflows
-- Product Hunt and Hacker News launch with minimal landing page and demo GIF
-- Conference CFPs and webinars (CNCF meetups) showing PR annotations and savings
-- Marketplace listings: GitHub Actions Marketplace and Docker Hub verified image
-- Outbound to FinOps practitioners on LinkedIn with ROI calculator
-- Referral program: 2 free Pro seats for 3 months when inviting another team
+        - Content Marketing
+- Webinars and Meetups
+- Partnerships with Cloud Providers
+- Community Engagement
+- Email Marketing
 
         ## Market Summary
 
-        Top-down: ~150k orgs run Kubernetes; ~60% use Helm; ~35% practice GitOps ⇒ ~31k likely Helm+GitOps orgs. Bottom-up SAM for indie team: 6–10k orgs with active FinOps/process maturity. Willingness-to-pay evidenced by Kubecost/Kyverno adoption and CI gating budgets. Expected conversion from Core to paid 6–10% over 12 months for active orgs trialing CI gates, split ~60% Team SaaS, ~35% Pro-only, ~5% Enterprise. Blended ARPU estimated ~$250/month for Team logos, ~$22/month for Pro-only, and $1,500/month for Enterprise. Projection below assumes conservative first-year reach and conversion from organic channels.
+        Target market includes DevOps, FinOps, and platform engineers using Kubernetes, estimated at 1.2 million individuals with growth potential in compliance tools.
