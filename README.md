@@ -63,7 +63,7 @@
             - Strategy: MIT core lints values.yaml for resource limits, replicas, and basic cost heuristics; Pro adds cloud price catalogs, OpenCost-calibrated simulations, Kyverno/Rego policy packs, PR annotations, environment baselines, team dashboards, and SSO.
             - Pricing: $129/month or $1,299/year, with enterprise and add-on options
             - Projected MRR: $15,480
-            - Gumroad / checkout link: add your sales link in `MONETIZATION.md`
+            - Gumroad / checkout link: `https://kilbyverse.gumroad.com/l/okike`
 
             ## How To Support / Get Pro Version
 
@@ -79,7 +79,7 @@
 
         - Suggested Gumroad product name: `HelmGuard  — Cost & Policy Preflight - Operations Automation Toolkit Pro`
         - Monetization Readiness Score: `86/100`
-        - Gumroad / Lemon Squeezy link: `https://your-store.example.com`
+        - Gumroad / Lemon Squeezy link: `https://kilbyverse.gumroad.com/l/okike`
         - Stripe checkout link: `https://buy.stripe.com/your-checkout`
         - Contact for team plans: `founder@example.com`
 
@@ -127,3 +127,13 @@
             ## License
 
             MIT
+
+
+## Get Pro Version
+This MIT release is free to use and modify. If you want hosted workflows, team features, or premium automation, create a paid upgrade path and link it here.
+
+- Suggested Gumroad product: `HelmGuard  — Cost & Policy Preflight - Kubernetes Teams Discover Cost Toolkit Pro`
+- Suggested pricing: `Free MIT core | One-time Pro license: $49 | Optional maintenance or automation subscription: $12/month`
+- Gumroad: `https://gumroad.com/l/your-product`
+- Stripe checkout: `https://buy.stripe.com/your-link`
+- Pro features: see `PRO_FEATURES.md`

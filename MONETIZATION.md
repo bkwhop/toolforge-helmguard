@@ -35,7 +35,7 @@ Positioning: Sell the Pro tier as the fastest way to automate repeat audits, exp
 
         ## Concrete Revenue Paths
 
-        - Gumroad / Lemon Squeezy listing: add your product link here
+        - Gumroad / Lemon Squeezy listing: https://kilbyverse.gumroad.com/l/okike
         - Stripe payment link: add your checkout link here
         - Hosted deployment target: Platform engineers, DevOps teams, and FinOps leads managing Helm-based deployments
         - Team / enterprise upsell: offer onboarding, premium templates, analytics, and admin controls

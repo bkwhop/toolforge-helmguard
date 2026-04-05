@@ -20,6 +20,7 @@
 - Policy packs, custom rules, or premium templates
 
             ## Gumroad Setup Checklist
+            - Gumroad product link: `https://kilbyverse.gumroad.com/l/okike`
 
             - Create a Gumroad product draft named 'HelmGuard  — Cost & Policy Preflight - Operations Automation Toolkit Pro'.
 - Paste the ready-to-copy product description and keep the first sentence as your simple sales hook.
@@ -63,3 +64,7 @@ pro_enabled = license_key.startswith("tfpro-") and len(license_key) >= 16
             - Show the free workflow first and let the user succeed quickly.
             - Offer Pro when the user wants speed, exports, automation, history, or collaboration.
             - Keep upgrade messaging helpful, never spammy.
+- Batch processing across multiple projects
+- Advanced exports, branded reports, and policy packs
+- CI automation, scheduled scans, and webhook workflows
+- Priority support and premium templates
